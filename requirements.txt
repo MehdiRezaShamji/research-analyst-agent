@@ -1,0 +1,4 @@
+groq==1.4.0
+tavily-python==0.7.26
+python-dotenv==1.2.2
+requests==2.34.2
